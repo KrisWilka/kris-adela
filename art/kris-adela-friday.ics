@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kris & Adela//Wedding//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fri-20270814@kris-adela
+DTSTAMP:20261125T080000Z
+DTSTART:20270813T150000Z
+DTEND:20270813T180000Z
+SUMMARY:Kris & Adéla – welcome drink
+LOCATION:Pytloun Sky Bar\, Václavské náměstí 779/16\, 110 00 Praha 1
+DESCRIPTION:Welcome drink on the rooftop the evening before the wedding.
+END:VEVENT
+END:VCALENDAR
